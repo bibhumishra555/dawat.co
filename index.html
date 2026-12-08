@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>The Dawat.co — A feast, delivered.</title>
+  <meta name="description" content="The Dawat.co is a cloud kitchen serving slow-cooked North Indian classics — paneer korma, chicken lollipop, dum biryani and mains — cooked fresh to order and delivered hot in 45 minutes." />
+  <meta name="theme-color" content="#0d0a08" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0a08'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f2a03c' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip-link" href="#menu">Skip to menu</a>
+
+  <div class="announce">
+    <p>Free delivery within 6&nbsp;km on orders above <strong>₹499</strong></p>
+    <p class="announce-dot" aria-hidden="true">•</p>
+    <p>Kitchen open 11:00&nbsp;–&nbsp;23:00, all days</p>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="The Dawat.co home">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span class="brand-text">
+          <span class="brand-name">The Dawat<span class="brand-tld">.co</span></span>
+          <span class="brand-sub">Cloud Kitchen</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="menu.html">Full menu</a>
+        <a href="#how">How it works</a>
+        <a href="#story">Our kitchen</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="cart-btn" type="button" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10.5" cy="20" r="1.4" fill="currentColor"/><circle cx="17.5" cy="20" r="1.4" fill="currentColor"/></svg>
+          <span>Cart</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <a class="btn btn-primary header-cta" href="#menu">Order now</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ── Hero ─────────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> Cloud kitchen · Since 2019</p>
+          <h1>
+            Real <span class="accent">dawat</span> energy,<br />
+            delivered to your door.
+          </h1>
+          <p class="lede">
+            Small-batch North Indian cooking from one kitchen, one team, no shortcuts.
+            Paneer korma simmered for four hours. Lollipops fried in fresh oil. Biryani
+            sealed on dum. All of it, hot at your doorstep in about 45 minutes.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu" data-order-cta>
+              Start your order
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="menu.html">See the full menu</a>
+          </div>
+
+          <div class="hero-proof">
+            <div class="proof-stars" aria-hidden="true">★★★★★</div>
+            <p><strong>4.8</strong> from <strong>2,400+</strong> orders across Swiggy &amp; Zomato</p>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <figure class="hero-frame">
+            <img src="assets/images/hero.jpg" alt="A Dawat spread: paneer korma, butter chicken, biryani, naan and chutneys on a dark table" width="1392" height="752" fetchpriority="high" />
+            <figcaption class="sr-only">The Dawat.co signature spread</figcaption>
+          </figure>
+
+          <div class="float-card float-rating">
+            <span class="float-label">Today's most ordered</span>
+            <strong>Paneer Korma</strong>
+            <span class="float-meta">118 orders &middot; ₹289</span>
+          </div>
+
+          <div class="float-card float-time">
+            <span class="pulse" aria-hidden="true"></span>
+            <div>
+              <strong>45 min</strong>
+              <span class="float-meta">average delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Marquee ──────────────────────────────────────────── -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Paneer Korma</span><i>◆</i><span>Chicken Lollipop</span><i>◆</i><span>Dum Biryani</span><i>◆</i><span>Butter Chicken</span><i>◆</i><span>Tandoori Tikka</span><i>◆</i><span>Garlic Naan</span><i>◆</i>
+        <span>Paneer Korma</span><i>◆</i><span>Chicken Lollipop</span><i>◆</i><span>Dum Biryani</span><i>◆</i><span>Butter Chicken</span><i>◆</i><span>Tandoori Tikka</span><i>◆</i><span>Garlic Naan</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- ── Menu ─────────────────────────────────────────────── -->
+    <section class="section menu-section" id="menu">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> The menu</p>
+            <h2>Six plates we're <span class="accent">famous</span> for</h2>
+          </div>
+          <p class="section-note">
+            Everything is cooked to order in a single kitchen in Andheri East.
+            Nothing is pre-plated, nothing sits under a lamp.
+          </p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter menu by category">
+          <button class="chip is-active" aria-pressed="true" data-filter="all" type="button">Everything</button>
+          <button class="chip" aria-pressed="false" data-filter="starters" type="button">Starters</button>
+          <button class="chip" aria-pressed="false" data-filter="main" type="button">Main course</button>
+          <button class="chip" aria-pressed="false" data-filter="biryani" type="button">Biryani &amp; rice</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+        <div class="menu-list-block">
+          <h3>Also on the menu</h3>
+          <ul class="menu-list">
+            <li><span>Butter naan</span><span class="dots" aria-hidden="true"></span><span class="price">₹59</span></li>
+            <li><span>Laccha paratha</span><span class="dots" aria-hidden="true"></span><span class="price">₹69</span></li>
+            <li><span>Dal makhani <em>(veg)</em></span><span class="dots" aria-hidden="true"></span><span class="price">₹219</span></li>
+            <li><span>Jeera rice</span><span class="dots" aria-hidden="true"></span><span class="price">₹149</span></li>
+            <li><span>Shahi tukda</span><span class="dots" aria-hidden="true"></span><span class="price">₹139</span></li>
+            <li><span>Masala chaas</span><span class="dots" aria-hidden="true"></span><span class="price">₹79</span></li>
+          </ul>
+        </div>
+
+        <a class="more-link" href="menu.html">
+          <span>
+            <span class="more-link-eyebrow">The full menu</span>
+            <strong>All 27 dishes, with prices and today's offers</strong>
+          </span>
+          <span class="more-link-cta">
+            Open the menu
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ── Signature split ──────────────────────────────────── -->
+    <section class="section signature" id="story">
+      <div class="wrap split">
+        <figure class="split-art reveal">
+          <img src="assets/images/kitchen.jpg" alt="A Dawat chef plating curry in the cloud kitchen under warm pendant lights" width="1184" height="880" loading="lazy" />
+          <figcaption>Andheri East kitchen · 6 chefs, one pass</figcaption>
+        </figure>
+
+        <div class="split-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> Our kitchen</p>
+          <h2>One kitchen. No franchise fog.</h2>
+          <p>
+            A cloud kitchen usually means a hundred menus under one roof. We went the
+            other way. The Dawat.co runs a single kitchen with a short menu, cooked by
+            six people who taste every batch before it leaves the pass.
+          </p>
+          <ul class="check-list">
+            <li>
+              <span class="check-num">01</span>
+              <div><strong>Gravies, not powders.</strong> Onion-tomato masala is bhuna from scratch each morning — no base gravy kits, no colour.</div>
+            </li>
+            <li>
+              <span class="check-num">02</span>
+              <div><strong>Oil changed daily.</strong> Lollipops and tikkas are fried in fresh oil, filtered and logged every service.</div>
+            </li>
+            <li>
+              <span class="check-num">03</span>
+              <div><strong>Packed to stay hot.</strong> Tamper-proof sealed bowls, vented lids, rotis in foil — food arrives as it left.</div>
+            </li>
+          </ul>
+          <div class="stat-row">
+            <div class="stat"><strong>4 hrs</strong><span>korma simmer</span></div>
+            <div class="stat"><strong>45 min</strong><span>avg. delivery</span></div>
+            <div class="stat"><strong>100%</strong><span>fresh oil daily</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── How it works ─────────────────────────────────────── -->
+    <section class="section how" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> How it works</p>
+            <h2>Three taps to a <span class="accent">full table</span></h2>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-index">01</span>
+            <h3>Pick your plates</h3>
+            <p>Build a box for one or a family spread for six. Add a note for spice level and allergies — the chef reads it.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-index">02</span>
+            <h3>We cook it fresh</h3>
+            <p>Your order hits the pass the moment it's confirmed. Korma is finished in the pan, tikkas go on coal, biryani is opened only at packing.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-index">03</span>
+            <h3>45 minutes, sealed hot</h3>
+            <p>Tracked delivery in insulated bags within 6&nbsp;km. If it's late, the next one's on us — that's the dawat guarantee.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ── Reviews ──────────────────────────────────────────── -->
+    <section class="section reviews" id="reviews">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> Guests</p>
+            <h2>Notes from the <span class="accent">table</span></h2>
+          </div>
+        </div>
+
+        <div class="review-grid">
+          <figure class="review reveal">
+            <div class="proof-stars" aria-hidden="true">★★★★★</div>
+            <blockquote>The korma is genuinely restaurant-grade — thick, nutty, and not a drop of orange colour. We order it every second Friday now.</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">RN</span><span><strong>Riya N.</strong> Powai · 14 orders</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="proof-stars" aria-hidden="true">★★★★★</div>
+            <blockquote>Chicken lollipops arrived crisp, which I did not think was possible in a delivery box. The chilli glaze is dangerous.</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">AK</span><span><strong>Aman K.</strong> Bandra · 22 orders</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="proof-stars" aria-hidden="true">★★★★★</div>
+            <blockquote>Ordered the family thali for a house party. Everything was packed separately, still steaming, and the biryani was the first thing gone.</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">SM</span><span><strong>Sneha M.</strong> Andheri · 9 orders</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA ──────────────────────────────────────────────── -->
+    <section class="cta-band">
+      <div class="wrap cta-inner">
+        <div>
+          <h2>Hungry? The pass is open.</h2>
+          <p>Order on WhatsApp and we'll confirm in under two minutes. Free delivery above ₹499 within 6&nbsp;km.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#" data-wa-link data-wa-message="Hi The Dawat.co, I'd like to place an order.">Order on WhatsApp</a>
+          <a class="btn btn-ghost" href="tel:+917549403697">Call the kitchen</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="The Dawat.co home">
+          <span class="brand-mark" aria-hidden="true">D</span>
+          <span class="brand-text">
+            <span class="brand-name">The Dawat<span class="brand-tld">.co</span></span>
+            <span class="brand-sub">Cloud Kitchen</span>
+          </span>
+        </a>
+        <p>Slow-cooked North Indian food, delivered from one kitchen in Andheri East, Mumbai.</p>
+        <p class="fssai">FSSAI Lic. 11523004000123</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="#menu">Menu</a>
+        <a href="menu.html">Full menu &amp; offers</a>
+        <a href="#how">How it works</a>
+        <a href="#story">Our kitchen</a>
+        <a href="#reviews">Reviews</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Order</h3>
+        <a href="#" data-wa-link data-wa-message="Hi The Dawat.co, I'd like to place an order.">WhatsApp</a>
+        <a href="tel:+917549403697">+91 75494 03697</a>
+        <a href="mailto:hello@thedawat.co">hello@thedawat.co</a>
+        <span class="footer-unavailable">Swiggy &middot; Zomato</span>
+      </div>
+
+      <div class="footer-col">
+        <h3>Hours</h3>
+        <p>Mon – Sun<br />11:00 – 23:00</p>
+        <p>Last order 22:40<br />Delivery within 6 km</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© <span id="year">2026</span> The Dawat.co. All rights reserved.</p>
+      <p>Made for people who take dinner seriously.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
